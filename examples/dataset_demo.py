@@ -14,5 +14,5 @@ df = pd.DataFrame(
 dataset = Dataset(df, target="Purchased")
 
 print(dataset.shape)
-print(dataset.features)
-print(dataset.target)
+print(dataset.X)
+print(dataset.y)
