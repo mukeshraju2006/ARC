@@ -10,8 +10,8 @@ class Dataset:
             raise ValueError(f"Target column '{target}' not found.")
         
         self.data = data 
-        self.y = data[target]
-        self.X = data.drop(columns=[target])
+        self.y = data[target].to_numpy()
+        self.X = data.drop(columns=[target]).to_numpy
 
     @property
     def shape(self):
